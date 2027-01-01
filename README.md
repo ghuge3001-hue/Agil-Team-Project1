@@ -9,5 +9,5 @@ Mini project Fopr Agil Practical
 -Agile Board
 _Markdown
 ## Branching Strategy
--main: stable code
+-main: stable codex
 -features branches: indvidual features
